@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FitTrack Pro | Jureej Bashir Daahir</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">
+        <i class="fas fa-bolt"></i> <span>FIT<span>TRACK</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Dashboard</a></li>
+        <li><a href="#services">Features</a></li>
+        <li><a href="#about">About Developer</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <main id="home">
+
+    <div class="welcome-banner">
+      <h1>Activity Dashboard</h1>
+      <p>Welcome, <strong>Jureej Bashir Daahir</strong> (ID: C5240029)</p>
+    </div>
+
+    <div class="dashboard-grid">
+      <div class="glass-card">
+        <h3><i class="fas fa-plus-circle"></i> Log Activity</h3>
+
+        <form id="fitness-form">
+          <div class="input-group">
+            <label>Exercise Name</label>
+            <input type="text" id="activity-name" placeholder="Running, Swimming..." required>
+          </div>
+
+          <div class="input-group">
+            <label>Calories Burned</label>
+            <input type="number" id="calories" placeholder="kcal" required>
+          </div>
+
+          <button type="submit" class="glow-btn">Save Entry</button>
+        </form>
+
+        <div id="form-feedback" class="error-msg"></div>
+      </div>
+
+      <div class="glass-card chart-card">
+        <h3><i class="fas fa-chart-line"></i> Progress Analytics</h3>
+        <canvas id="progressChart"></canvas>
+      </div>
+
+    </div>
+
+    <div class="history-container glass-card">
+      <h3>Recent Logs</h3>
+      <div id="activity-list" class="activity-grid"></div>
+    </div>
+
+  </main>
+
+  <section id="services" class="features-section why-fittrack">
+
+    <h2 class="section-title">Our service info</h2>
+
+    <div class="why-container">
+
+      <div class="developer-side glass-card">
+        <img src="janka.jpeg" alt="Jureej Bashir Daahir">
+        <h3>Jureej Bashir Daahir</h3>
+        <p>
+          Front-end developer jecel sameynta apps fudud oo waxtar leh.
+          FitTrack waa mashruuc waxbarasho oo lagu barto JavaScript & DOM.
+        </p>
+
+        <div class="dev-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+
+      <div class="features-grid">
+
+    <div class="feature-card">
+      <div class="icon">⚡</div>
+      <h3>Instant Feedback</h3>
+      <p>Waxaad si dhaqso ah u arkeysaa natiijada jimicsigaaga.</p>
+    </div>
+
+        <div class="feature-card">
+      <div class="icon">📊</div>
+      <h3>Real-Time Updates</h3>
+      <p>Graph-ka si toos ah ayuu isu beddelaa markaad xog geliso.</p>
+    </div>
+
+
+        <div class="feature-card">
+      <div class="icon">💾</div>
+      <h3>Local Storage</h3>
+      <p>Xogtaada browser-ka ayaa lagu keydiyaa mar walba.</p>
+    </div>
+         <div class="feature-card">
+      <div class="icon">🔒</div>
+      <h3>Private</h3>
+      <p>Xogtaada adiga kaliya ayaa arka, server ma jiro.</p>
+    </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About the Developer</h2>
+
+    <div class="about-container">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+
+          <div class="flip-card-front">
+            <img src="janka.jpeg" alt="Jureej Bashir Daahir">
+            <div class="name-tag">Jureej Bashir Daahir</div>
+          </div>
+
+          <div class="flip-card-back">
+            <h3>Jureej Bashir Daahir</h3>
+            <div class="id-badge">ID: C1240462</div>
+            <p class="bio">
+              Project developer for <strong>CA243</strong>. Specialized in modern UI/UX and JavaScript logic.
+            </p>
+
+            <div class="skills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JS ES6</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 FITTRACK | Jureej Bashir Daahir (C1240462) | CM241 Project</p>
+  </footer>
+
+  <script src="javascript.js"></script>
+
+</body>
+</html>
